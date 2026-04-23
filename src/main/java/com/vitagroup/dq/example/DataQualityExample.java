@@ -1,17 +1,17 @@
 package com.vitagroup.dq.example;
 
-import com.vitagroup.dq.domain.config.MetricConfiguration;
-import com.vitagroup.dq.domain.enums.DataQualityDimension;
-import com.vitagroup.dq.domain.enums.PathType;
-import com.vitagroup.dq.domain.metric.DataQualityMetric;
-import com.vitagroup.dq.domain.model.AggregatedMetricResult;
-import com.vitagroup.dq.domain.model.PeriodMetrics;
-import com.vitagroup.dq.domain.service.MetricExecutor;
-import com.vitagroup.dq.domain.service.MetricRegistry;
-import com.vitagroup.dq.domain.valueobjects.CodeSystemReference;
-import com.vitagroup.dq.domain.valueobjects.DataPath;
-import com.vitagroup.dq.domain.valueobjects.Range;
-import com.vitagroup.dq.domain.valueobjects.TimeWindow;
+import com.vitagroup.dq.model.metricsconfig.MetricConfiguration;
+import com.vitagroup.dq.model.enums.DataQualityDimension;
+import com.vitagroup.dq.model.enums.PathType;
+import com.vitagroup.dq.model.metric.DataQualityMetric;
+import com.vitagroup.dq.model.results.AggregatedMetricResult;
+import com.vitagroup.dq.model.results.PeriodMetrics;
+import com.vitagroup.dq.service.MetricExecutor;
+import com.vitagroup.dq.service.MetricRegistry;
+import com.vitagroup.dq.model.valueobjects.CodeSystemReference;
+import com.vitagroup.dq.model.valueobjects.DataPath;
+import com.vitagroup.dq.model.valueobjects.Range;
+import com.vitagroup.dq.model.valueobjects.TimeWindow;
 
 import java.time.LocalDateTime;
 import java.util.List;
